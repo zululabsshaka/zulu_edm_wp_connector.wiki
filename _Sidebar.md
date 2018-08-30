@@ -1,1 +1,1 @@
-![Screen Shot 1](https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-1.png)
+![](https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-1.png)
