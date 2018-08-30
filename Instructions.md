@@ -159,6 +159,4 @@ Please double-check those items and hopefully getting them right will fix the is
 = 1.1.3 =
 * updating the tags
 <br>
-<img src="https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-1.png"><br>
-<img src="https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-2.png"><br>
-<img src="https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-3.png"><br>
+![](https://plugins.svn.wordpress.org/zulu-edm-contact-form-7-sync/assets/screenshot-1.png)
